@@ -1,4 +1,4 @@
-# Hi, I'm Dajon, an [IT Professional](https://github.com/Dajon3123/Dajon3123/tree/main) ☺
+# Hi, I'm Dajon, an [IT Professional](www.linkedin.com/in/dajon-magbie-110707166) ☺
 
 ## 👨‍💻 Information Technology Projects:
 
