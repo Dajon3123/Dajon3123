@@ -12,7 +12,7 @@
   - [Network Security Groups (NSGs) and Inspecting Network Protocols](https://github.com/Dajon3123/azure-network-protocols)
 
 - **Wazuh SIEM Home Lab**
-  - [Wazuh SIEM: Ubuntu Server Deployment, Installation, and Troubleshooting](https://github.com/Dajon3123/wazuh-siem-home-lab)
+  - [Wazuh SIEM: Ubuntu Server Deployment, Installation, and Troubleshooting](https://github.com/Dajon3123/wazuh-siem-home-lab.)
 
 ## 🤳 Connect with me:
 
