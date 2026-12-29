@@ -1,20 +1,21 @@
-<h1>Hi, I'm Dajon, an <a href="https://linkedin.com/in/Josh">IT Professional</a>☺</h1>
+# Hi, I'm Dajon, an [IT Professional](https://linkedin.com/in/Dajon) ☺
 
-<h2>👨‍💻 Information Technology Projects:</h2>
+## 👨‍💻 Information Technology Projects:
 
-- <b>osTicket (Help Desk Ticketing System)</b>
+- **osTicket (Help Desk Ticketing System)**
   - [osTicket: Prerequisites and Installation](https://github.com/Dajon3123/osticket-prereqs)
   - [osTicket: Post-Installation Configuration](https://github.com/Dajon3123/post-install-config)
   - [osTicket: Ticket Lifecycle Examples](https://github.com/Dajon3123/ticket-lifecycle)
-- <b>Microsoft Azure</b>
+
+- **Microsoft Azure**
   - [Configuring On-premises Active Directory within Azure VMs](https://github.com/Dajon3123/configure-ad)
   - [Network Security Groups (NSGs) and Inspecting Network Protocols](https://github.com/Dajon3123/azure-network-protocols)
 
-<h2>🤳Connect with me:</h2>
+- **Wazuh SIEM Home Lab**
+  - [Wazuh SIEM: Ubuntu Server Deployment, Installation, and Troubleshooting](https://github.com/Dajon3123/wazuh-siem-home-lab)
 
+## 🤳 Connect with me:
 
-
-
-[twitter]: https://twitter.com/Dajon
-[instagram]: https://www.instagram.com/Dajon
-[linkedin]: https://linkedin.com/in/Dajon
+- [LinkedIn](https://linkedin.com/in/Dajon)
+- [Twitter](https://twitter.com/Dajon)
+- [Instagram](https://www.instagram.com/Dajon)
