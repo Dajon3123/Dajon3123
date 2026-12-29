@@ -16,6 +16,5 @@
 
 ## 🤳 Connect with me:
 
-- [LinkedIn](https://linkedin.com/in/Dajon)
-- [Twitter](https://twitter.com/Dajon)
-- [Instagram](https://www.instagram.com/Dajon)
+- [LinkedIn](https://www.linkedin.com/in/dajon-magbie-110707166/)
+
